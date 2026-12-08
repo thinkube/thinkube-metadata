@@ -441,6 +441,26 @@
       }
     },
     {
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "name": "Qwen 4 35B-A3B FP8",
+      "params_b": 35.0,
+      "active_params_b": 3.0,
+      "quantization": "FP8",
+      "context_length": 1048576,
+      "description": "Qwen 4 35B MoE (3B active) in FP8, Qwen's own quantization, 60 GB. Vision + text, thinking mode (off with enable_thinking false), tool use. Needs a vLLM with qwen4_moe (vLLM main from #71659). Apache 2.0.",
+      "server_type": [
+        "vllm"
+      ],
+      "task": "text-generation",
+      "reasoning_format": "qwen4",
+      "tool_use": true,
+      "stop_tokens": [],
+      "license": "apache-2.0",
+      "gated": false,
+      "serving_name": "Qwen/Qwen4-35B-A3B-FP8",
+      "tool_call_parser": "qwen4"
+    },
+    {
       "id": "Qwen/Qwen3.6-35B-A3B",
       "name": "Qwen 3.6 35B-A3B (BF16, fine-tuning)",
       "params_b": 35.0,
