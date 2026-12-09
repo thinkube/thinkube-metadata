@@ -459,7 +459,10 @@
       "gated": false,
       "serving_name": "Qwen/Qwen4-35B-A3B-FP8",
       "tool_call_parser": "qwen4",
-      "format": "qwen4"
+      "format": "qwen4",
+      "server_args": [
+        "--trust-remote-code"
+      ]
     },
     {
       "id": "Qwen/Qwen3.6-35B-A3B",
