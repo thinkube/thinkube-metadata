@@ -447,7 +447,7 @@
       "active_params_b": 3.0,
       "quantization": "FP8",
       "context_length": 1048576,
-      "description": "Qwen 4 35B MoE (3B active) in FP8, Qwen's own quantization, 60 GB. Vision + text, thinking mode (off with enable_thinking false), tool use. Needs a vLLM with qwen4_moe (vLLM main from #71659). Apache 2.0. Mirrored as its files (format qwen4): its tokenizer is custom code (tokenization_qwen4.py) that the mirror's transformers does not run.",
+      "description": "Qwen 4 35B MoE (3B active) in FP8, Qwen's own quantization, 60 GB. Text only as served (--language-model-only: the vision encoder's attention kernel of the vLLM wheel needs a CUDA 13.2 driver), thinking mode (off with enable_thinking false), tool use. Needs a vLLM with qwen4_moe (vLLM main from #71659). Apache 2.0. Mirrored as its files (format qwen4): its tokenizer is custom code (tokenization_qwen4.py) that the mirror's transformers does not run.",
       "server_type": [
         "vllm"
       ],
@@ -461,7 +461,8 @@
       "tool_call_parser": "qwen4",
       "format": "qwen4",
       "server_args": [
-        "--trust-remote-code"
+        "--trust-remote-code",
+        "--language-model-only"
       ]
     },
     {
