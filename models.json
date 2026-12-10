@@ -491,7 +491,7 @@
       "active_params_b": null,
       "quantization": "BF16",
       "context_length": 131072,
-      "description": "Llama 3.1 8B Instruct in BF16, a base for LoRA and QLoRA fine-tuning and the reference model of llebre's benchmarks. 128K context. 16 GB. Llama 3.1 Community License; gated.",
+      "description": "Llama 3.1 8B Instruct in BF16, a base for LoRA and QLoRA fine-tuning and the reference model of Meep²'s benchmarks. 128K context. 16 GB. Llama 3.1 Community License; gated.",
       "server_type": [
         "unsloth"
       ],
@@ -516,7 +516,7 @@
       "active_params_b": null,
       "quantization": "NVFP4",
       "context_length": 131072,
-      "description": "Llama 3.1 8B Instruct, NVIDIA ModelOpt NVFP4 for Blackwell GPUs. The NVFP4 base for checking LoRA adapters on an NVFP4 base in TensorRT-LLM and vLLM, and llebre training on NVFP4 weights. About 6 GB. Llama 3.1 Community License (NVIDIA's terms in LICENSE.pdf).",
+      "description": "Llama 3.1 8B Instruct, NVIDIA ModelOpt NVFP4 for Blackwell GPUs. The NVFP4 base for checking LoRA adapters on an NVFP4 base in TensorRT-LLM and vLLM, and Meep² training on NVFP4 weights. About 6 GB. Llama 3.1 Community License (NVIDIA's terms in LICENSE.pdf).",
       "server_type": [
         "tensorrt-llm",
         "vllm"
