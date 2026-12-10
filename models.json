@@ -461,7 +461,8 @@
       "tool_call_parser": "qwen4",
       "format": "qwen4",
       "capabilities": [
-        "vision"
+        "vision",
+        "video"
       ],
       "server_args": [
         "--trust-remote-code",
